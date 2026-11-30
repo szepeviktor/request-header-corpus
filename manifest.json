@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T12:45:54.063Z",
+  "generated_at": "2026-11-30T13:41:15.670Z",
   "observations": [
     {
       "client": {
@@ -15,7 +15,7 @@
         "architecture": "arm64",
         "headless": true,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -32,7 +32,7 @@
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:45:54.063Z"
+      "observed_at": "2026-11-30T13:41:06.730Z"
     },
     {
       "client": {
@@ -47,7 +47,7 @@
         "architecture": "arm64",
         "headless": true,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -64,7 +64,7 @@
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:45:53.820Z"
+      "observed_at": "2026-11-30T13:41:06.642Z"
     },
     {
       "client": {
@@ -79,7 +79,7 @@
         "architecture": "arm64",
         "headless": true,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -96,7 +96,7 @@
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:45:53.659Z"
+      "observed_at": "2026-11-30T13:41:06.480Z"
     },
     {
       "client": {
@@ -111,7 +111,7 @@
         "architecture": "arm64",
         "headless": true,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -128,7 +128,7 @@
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:45:53.479Z"
+      "observed_at": "2026-11-30T13:41:06.376Z"
     },
     {
       "client": {
@@ -143,7 +143,7 @@
         "architecture": "arm64",
         "headless": true,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -160,7 +160,7 @@
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:45:53.256Z"
+      "observed_at": "2026-11-30T13:41:06.236Z"
     },
     {
       "client": {
@@ -175,7 +175,7 @@
         "architecture": "arm64",
         "headless": true,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -192,22 +192,22 @@
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:45:52.194Z"
+      "observed_at": "2026-11-30T13:41:05.836Z"
     },
     {
       "client": {
         "name": "chrome",
-        "version": "157.0.8103.79",
+        "version": "158.0.8127.89",
         "engine": "chromium",
         "channel": "stable",
-        "driver_version": "157.0.8103.78"
+        "driver_version": "158.0.8127.88"
       },
       "environment": {
         "os": "windows-2025",
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -220,26 +220,26 @@
         "url": "https://http1.app.test:444/capture/ajax"
       },
       "request": {
-        "raw_file": "raw/chrome/157.0.8103.79/windows-2025/http1/ajax-post.txt",
+        "raw_file": "raw/chrome/158.0.8127.89/windows-2025/http1/ajax-post.txt",
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:51.594Z"
+      "observed_at": "2026-11-30T13:41:12.123Z"
     },
     {
       "client": {
         "name": "chrome",
-        "version": "157.0.8103.79",
+        "version": "158.0.8127.89",
         "engine": "chromium",
         "channel": "stable",
-        "driver_version": "157.0.8103.78"
+        "driver_version": "158.0.8127.88"
       },
       "environment": {
         "os": "windows-2025",
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -252,26 +252,26 @@
         "url": "https://http1.app.test:444/capture/form"
       },
       "request": {
-        "raw_file": "raw/chrome/157.0.8103.79/windows-2025/http1/form-post.txt",
+        "raw_file": "raw/chrome/158.0.8127.89/windows-2025/http1/form-post.txt",
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:51.370Z"
+      "observed_at": "2026-11-30T13:41:12.061Z"
     },
     {
       "client": {
         "name": "chrome",
-        "version": "157.0.8103.79",
+        "version": "158.0.8127.89",
         "engine": "chromium",
         "channel": "stable",
-        "driver_version": "157.0.8103.78"
+        "driver_version": "158.0.8127.88"
       },
       "environment": {
         "os": "windows-2025",
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -284,26 +284,26 @@
         "url": "https://http1.app.test:444/capture/navigation"
       },
       "request": {
-        "raw_file": "raw/chrome/157.0.8103.79/windows-2025/http1/navigation-get.txt",
+        "raw_file": "raw/chrome/158.0.8127.89/windows-2025/http1/navigation-get.txt",
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:51.286Z"
+      "observed_at": "2026-11-30T13:41:11.964Z"
     },
     {
       "client": {
         "name": "chrome",
-        "version": "157.0.8103.79",
+        "version": "158.0.8127.89",
         "engine": "chromium",
         "channel": "stable",
-        "driver_version": "157.0.8103.78"
+        "driver_version": "158.0.8127.88"
       },
       "environment": {
         "os": "windows-2025",
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -316,26 +316,26 @@
         "url": "https://app.test/capture/ajax"
       },
       "request": {
-        "raw_file": "raw/chrome/157.0.8103.79/windows-2025/http2/ajax-post.txt",
+        "raw_file": "raw/chrome/158.0.8127.89/windows-2025/http2/ajax-post.txt",
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:51.236Z"
+      "observed_at": "2026-11-30T13:41:11.888Z"
     },
     {
       "client": {
         "name": "chrome",
-        "version": "157.0.8103.79",
+        "version": "158.0.8127.89",
         "engine": "chromium",
         "channel": "stable",
-        "driver_version": "157.0.8103.78"
+        "driver_version": "158.0.8127.88"
       },
       "environment": {
         "os": "windows-2025",
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -348,26 +348,26 @@
         "url": "https://app.test/capture/form"
       },
       "request": {
-        "raw_file": "raw/chrome/157.0.8103.79/windows-2025/http2/form-post.txt",
+        "raw_file": "raw/chrome/158.0.8127.89/windows-2025/http2/form-post.txt",
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:51.175Z"
+      "observed_at": "2026-11-30T13:41:11.825Z"
     },
     {
       "client": {
         "name": "chrome",
-        "version": "157.0.8103.79",
+        "version": "158.0.8127.89",
         "engine": "chromium",
         "channel": "stable",
-        "driver_version": "157.0.8103.78"
+        "driver_version": "158.0.8127.88"
       },
       "environment": {
         "os": "windows-2025",
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -380,16 +380,16 @@
         "url": "https://app.test/capture/navigation"
       },
       "request": {
-        "raw_file": "raw/chrome/157.0.8103.79/windows-2025/http2/navigation-get.txt",
+        "raw_file": "raw/chrome/158.0.8127.89/windows-2025/http2/navigation-get.txt",
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:50.896Z"
+      "observed_at": "2026-11-30T13:41:11.625Z"
     },
     {
       "client": {
         "name": "edge",
-        "version": "157.0.4341.60",
+        "version": "158.0.4370.33",
         "engine": "chromium",
         "channel": "stable",
         "driver_version": "Edge"
@@ -399,7 +399,7 @@
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -412,16 +412,16 @@
         "url": "https://http1.app.test:444/capture/ajax"
       },
       "request": {
-        "raw_file": "raw/edge/157.0.4341.60/windows-2025/http1/ajax-post.txt",
+        "raw_file": "raw/edge/158.0.4370.33/windows-2025/http1/ajax-post.txt",
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:43.068Z"
+      "observed_at": "2026-11-30T13:41:02.588Z"
     },
     {
       "client": {
         "name": "edge",
-        "version": "157.0.4341.60",
+        "version": "158.0.4370.33",
         "engine": "chromium",
         "channel": "stable",
         "driver_version": "Edge"
@@ -431,7 +431,7 @@
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -444,16 +444,16 @@
         "url": "https://http1.app.test:444/capture/form"
       },
       "request": {
-        "raw_file": "raw/edge/157.0.4341.60/windows-2025/http1/form-post.txt",
+        "raw_file": "raw/edge/158.0.4370.33/windows-2025/http1/form-post.txt",
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:42.991Z"
+      "observed_at": "2026-11-30T13:41:02.349Z"
     },
     {
       "client": {
         "name": "edge",
-        "version": "157.0.4341.60",
+        "version": "158.0.4370.33",
         "engine": "chromium",
         "channel": "stable",
         "driver_version": "Edge"
@@ -463,7 +463,7 @@
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -476,16 +476,16 @@
         "url": "https://http1.app.test:444/capture/navigation"
       },
       "request": {
-        "raw_file": "raw/edge/157.0.4341.60/windows-2025/http1/navigation-get.txt",
+        "raw_file": "raw/edge/158.0.4370.33/windows-2025/http1/navigation-get.txt",
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:42.883Z"
+      "observed_at": "2026-11-30T13:41:02.222Z"
     },
     {
       "client": {
         "name": "edge",
-        "version": "157.0.4341.60",
+        "version": "158.0.4370.33",
         "engine": "chromium",
         "channel": "stable",
         "driver_version": "Edge"
@@ -495,7 +495,7 @@
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -508,16 +508,16 @@
         "url": "https://app.test/capture/ajax"
       },
       "request": {
-        "raw_file": "raw/edge/157.0.4341.60/windows-2025/http2/ajax-post.txt",
+        "raw_file": "raw/edge/158.0.4370.33/windows-2025/http2/ajax-post.txt",
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:42.811Z"
+      "observed_at": "2026-11-30T13:41:02.133Z"
     },
     {
       "client": {
         "name": "edge",
-        "version": "157.0.4341.60",
+        "version": "158.0.4370.33",
         "engine": "chromium",
         "channel": "stable",
         "driver_version": "Edge"
@@ -527,7 +527,7 @@
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -540,16 +540,16 @@
         "url": "https://app.test/capture/form"
       },
       "request": {
-        "raw_file": "raw/edge/157.0.4341.60/windows-2025/http2/form-post.txt",
+        "raw_file": "raw/edge/158.0.4370.33/windows-2025/http2/form-post.txt",
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:42.573Z"
+      "observed_at": "2026-11-30T13:41:02.045Z"
     },
     {
       "client": {
         "name": "edge",
-        "version": "157.0.4341.60",
+        "version": "158.0.4370.33",
         "engine": "chromium",
         "channel": "stable",
         "driver_version": "Edge"
@@ -559,7 +559,7 @@
         "architecture": "AMD64",
         "headless": true,
         "runner_image": "win25-vs2026",
-        "runner_image_version": "20261116.315.1"
+        "runner_image_version": "20261123.321.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -572,16 +572,16 @@
         "url": "https://app.test/capture/navigation"
       },
       "request": {
-        "raw_file": "raw/edge/157.0.4341.60/windows-2025/http2/navigation-get.txt",
+        "raw_file": "raw/edge/158.0.4370.33/windows-2025/http2/navigation-get.txt",
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:42.381Z"
+      "observed_at": "2026-11-30T13:41:01.858Z"
     },
     {
       "client": {
         "name": "firefox",
-        "version": "160.0.1",
+        "version": "161.0",
         "engine": "gecko",
         "channel": "stable",
         "driver_version": "0.37.1"
@@ -591,7 +591,7 @@
         "architecture": "x86_64",
         "headless": true,
         "runner_image": "ubuntu24",
-        "runner_image_version": "20261116.376.1"
+        "runner_image_version": "20261122.23.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -604,16 +604,16 @@
         "url": "https://http1.app.test:444/capture/ajax"
       },
       "request": {
-        "raw_file": "raw/firefox/160.0.1/ubuntu-24.04/http1/ajax-post.txt",
+        "raw_file": "raw/firefox/161.0/ubuntu-24.04/http1/ajax-post.txt",
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:44.786Z"
+      "observed_at": "2026-11-30T13:41:15.670Z"
     },
     {
       "client": {
         "name": "firefox",
-        "version": "160.0.1",
+        "version": "161.0",
         "engine": "gecko",
         "channel": "stable",
         "driver_version": "0.37.1"
@@ -623,7 +623,7 @@
         "architecture": "x86_64",
         "headless": true,
         "runner_image": "ubuntu24",
-        "runner_image_version": "20261116.376.1"
+        "runner_image_version": "20261122.23.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -636,16 +636,16 @@
         "url": "https://http1.app.test:444/capture/form"
       },
       "request": {
-        "raw_file": "raw/firefox/160.0.1/ubuntu-24.04/http1/form-post.txt",
+        "raw_file": "raw/firefox/161.0/ubuntu-24.04/http1/form-post.txt",
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:44.725Z"
+      "observed_at": "2026-11-30T13:41:15.641Z"
     },
     {
       "client": {
         "name": "firefox",
-        "version": "160.0.1",
+        "version": "161.0",
         "engine": "gecko",
         "channel": "stable",
         "driver_version": "0.37.1"
@@ -655,7 +655,7 @@
         "architecture": "x86_64",
         "headless": true,
         "runner_image": "ubuntu24",
-        "runner_image_version": "20261116.376.1"
+        "runner_image_version": "20261122.23.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -668,16 +668,16 @@
         "url": "https://http1.app.test:444/capture/navigation"
       },
       "request": {
-        "raw_file": "raw/firefox/160.0.1/ubuntu-24.04/http1/navigation-get.txt",
+        "raw_file": "raw/firefox/161.0/ubuntu-24.04/http1/navigation-get.txt",
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:44.657Z"
+      "observed_at": "2026-11-30T13:41:15.607Z"
     },
     {
       "client": {
         "name": "firefox",
-        "version": "160.0.1",
+        "version": "161.0",
         "engine": "gecko",
         "channel": "stable",
         "driver_version": "0.37.1"
@@ -687,7 +687,7 @@
         "architecture": "x86_64",
         "headless": true,
         "runner_image": "ubuntu24",
-        "runner_image_version": "20261116.376.1"
+        "runner_image_version": "20261122.23.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -700,16 +700,16 @@
         "url": "https://app.test/capture/ajax"
       },
       "request": {
-        "raw_file": "raw/firefox/160.0.1/ubuntu-24.04/http2/ajax-post.txt",
+        "raw_file": "raw/firefox/161.0/ubuntu-24.04/http2/ajax-post.txt",
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:44.594Z"
+      "observed_at": "2026-11-30T13:41:15.569Z"
     },
     {
       "client": {
         "name": "firefox",
-        "version": "160.0.1",
+        "version": "161.0",
         "engine": "gecko",
         "channel": "stable",
         "driver_version": "0.37.1"
@@ -719,7 +719,7 @@
         "architecture": "x86_64",
         "headless": true,
         "runner_image": "ubuntu24",
-        "runner_image_version": "20261116.376.1"
+        "runner_image_version": "20261122.23.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -732,16 +732,16 @@
         "url": "https://app.test/capture/form"
       },
       "request": {
-        "raw_file": "raw/firefox/160.0.1/ubuntu-24.04/http2/form-post.txt",
+        "raw_file": "raw/firefox/161.0/ubuntu-24.04/http2/form-post.txt",
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:44.523Z"
+      "observed_at": "2026-11-30T13:41:15.529Z"
     },
     {
       "client": {
         "name": "firefox",
-        "version": "160.0.1",
+        "version": "161.0",
         "engine": "gecko",
         "channel": "stable",
         "driver_version": "0.37.1"
@@ -751,7 +751,7 @@
         "architecture": "x86_64",
         "headless": true,
         "runner_image": "ubuntu24",
-        "runner_image_version": "20261116.376.1"
+        "runner_image_version": "20261122.23.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -764,11 +764,11 @@
         "url": "https://app.test/capture/navigation"
       },
       "request": {
-        "raw_file": "raw/firefox/160.0.1/ubuntu-24.04/http2/navigation-get.txt",
+        "raw_file": "raw/firefox/161.0/ubuntu-24.04/http2/navigation-get.txt",
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:44.412Z"
+      "observed_at": "2026-11-30T13:41:15.453Z"
     },
     {
       "client": {
@@ -783,7 +783,7 @@
         "architecture": "arm64",
         "headless": false,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -800,7 +800,7 @@
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:50.648Z"
+      "observed_at": "2026-11-30T13:40:50.846Z"
     },
     {
       "client": {
@@ -815,7 +815,7 @@
         "architecture": "arm64",
         "headless": false,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -832,7 +832,7 @@
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:50.263Z"
+      "observed_at": "2026-11-30T13:40:49.844Z"
     },
     {
       "client": {
@@ -847,7 +847,7 @@
         "architecture": "arm64",
         "headless": false,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -864,7 +864,7 @@
         "http_version": "1.1",
         "protocol": "http1"
       },
-      "observed_at": "2026-11-23T12:40:49.735Z"
+      "observed_at": "2026-11-30T13:40:49.635Z"
     },
     {
       "client": {
@@ -879,7 +879,7 @@
         "architecture": "arm64",
         "headless": false,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -896,7 +896,7 @@
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:49.365Z"
+      "observed_at": "2026-11-30T13:40:49.488Z"
     },
     {
       "client": {
@@ -911,7 +911,7 @@
         "architecture": "arm64",
         "headless": false,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -928,7 +928,7 @@
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:48.070Z"
+      "observed_at": "2026-11-30T13:40:49.233Z"
     },
     {
       "client": {
@@ -943,7 +943,7 @@
         "architecture": "arm64",
         "headless": false,
         "runner_image": "macos15",
-        "runner_image_version": "20261118.0550.1"
+        "runner_image_version": "20261123.0558.1"
       },
       "tls": {
         "trusted_by_browser": true,
@@ -960,7 +960,7 @@
         "http_version": "2.0",
         "protocol": "http2"
       },
-      "observed_at": "2026-11-23T12:40:46.705Z"
+      "observed_at": "2026-11-30T13:40:48.519Z"
     }
   ]
 }
