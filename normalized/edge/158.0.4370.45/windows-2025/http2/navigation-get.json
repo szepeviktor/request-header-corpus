@@ -2,7 +2,7 @@
   "schema_version": 1,
   "client": {
     "name": "edge",
-    "version": "158.0.4370.33",
+    "version": "158.0.4370.45",
     "engine": "chromium",
     "channel": "stable",
     "driver_version": "Edge"
@@ -12,7 +12,7 @@
     "architecture": "AMD64",
     "headless": true,
     "runner_image": "win25-vs2026",
-    "runner_image_version": "20261123.321.1"
+    "runner_image_version": "20261129.326.1"
   },
   "tls": {
     "trusted_by_browser": true,
@@ -20,9 +20,9 @@
     "secure_context": true
   },
   "scenario": {
-    "id": "form-post",
-    "method": "POST",
-    "url": "https://app.test/capture/form"
+    "id": "navigation-get",
+    "method": "GET",
+    "url": "https://app.test/capture/navigation"
   },
   "request": {
     "protocol": "http2",
@@ -32,10 +32,10 @@
         "app.test"
       ],
       ":method": [
-        "POST"
+        "GET"
       ],
       ":path": [
-        "/capture/form?token=header-corpus-http2-form-post"
+        "/capture/navigation?token=header-corpus-http2-navigation-get"
       ],
       ":scheme": [
         "https"
@@ -49,23 +49,8 @@
       "accept-language": [
         "en-US,en;q=0.9"
       ],
-      "cache-control": [
-        "max-age=0"
-      ],
-      "content-length": [
-        "21"
-      ],
-      "content-type": [
-        "application/x-www-form-urlencoded"
-      ],
-      "origin": [
-        "https://app.test"
-      ],
       "priority": [
         "u=0, i"
-      ],
-      "referer": [
-        "https://app.test/scenario/form?token=header-corpus-http2-form-post"
       ],
       "sec-ch-ua": [
         "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\""
@@ -83,7 +68,7 @@
         "navigate"
       ],
       "sec-fetch-site": [
-        "same-origin"
+        "none"
       ],
       "sec-fetch-user": [
         "?1"

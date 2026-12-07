@@ -2,7 +2,7 @@
   "schema_version": 1,
   "client": {
     "name": "edge",
-    "version": "158.0.4370.33",
+    "version": "158.0.4370.45",
     "engine": "chromium",
     "channel": "stable",
     "driver_version": "Edge"
@@ -12,7 +12,7 @@
     "architecture": "AMD64",
     "headless": true,
     "runner_image": "win25-vs2026",
-    "runner_image_version": "20261123.321.1"
+    "runner_image_version": "20261129.326.1"
   },
   "tls": {
     "trusted_by_browser": true,
