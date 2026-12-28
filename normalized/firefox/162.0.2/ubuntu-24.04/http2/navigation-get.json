@@ -2,7 +2,7 @@
   "schema_version": 1,
   "client": {
     "name": "firefox",
-    "version": "162.0.1",
+    "version": "162.0.2",
     "engine": "gecko",
     "channel": "stable",
     "driver_version": "0.37.1"
